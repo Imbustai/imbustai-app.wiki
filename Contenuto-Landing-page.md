@@ -1,4 +1,4 @@
-  🧠 STRUTTURA PERFETTA LANDING
+🧠 STRUTTURA PERFETTA LANDING
 ## 🔴 1. HERO (prima schermata)
 
 Headline (più forte):
